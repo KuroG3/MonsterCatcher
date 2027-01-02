@@ -7,6 +7,8 @@ public class MonsterBase : ScriptableObject
     public string characterName;
     public int characterId;
     public Element type1, type2;
+    public Sprite characterSprite;
+    public MovepoolEntry[] movepool;
 
     [Header("Base Statistics")]
     [Min(0)]

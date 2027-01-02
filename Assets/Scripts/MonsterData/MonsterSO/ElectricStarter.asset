@@ -13,9 +13,15 @@ MonoBehaviour:
   m_Name: ElectricStarter
   m_EditorClassIdentifier: Assembly-CSharp::CharacterBase
   characterName: Electric
-  characterId: 1
+  characterId: 5
   type1: 6
   type2: 0
+  characterSprite: {fileID: 0}
+  movepool:
+  - move: {fileID: 11400000, guid: 7ba338ee83613f14babcbb3bd7413f9f, type: 2}
+    learningLevel: 0
+  - move: {fileID: 11400000, guid: cb898abc245449e46b130aa269ee3804, type: 2}
+    learningLevel: 5
   health: 55
   attack: 50
   defense: 45

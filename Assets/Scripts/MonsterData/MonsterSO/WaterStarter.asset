@@ -12,10 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d607f6f31e38ae546a2dc3d9dc46bdf8, type: 3}
   m_Name: WaterStarter
   m_EditorClassIdentifier: Assembly-CSharp::CharacterBase
-  characterName: Water Snake
-  characterId: 1
+  characterName: Water
+  characterId: 3
   type1: 3
   type2: 0
+  characterSprite: {fileID: 0}
+  movepool:
+  - move: {fileID: 11400000, guid: 7ba338ee83613f14babcbb3bd7413f9f, type: 2}
+    learningLevel: 0
+  - move: {fileID: 11400000, guid: fda62a7a9dc4f7c42923f0d23631e41b, type: 2}
+    learningLevel: 5
   health: 55
   attack: 45
   defense: 50

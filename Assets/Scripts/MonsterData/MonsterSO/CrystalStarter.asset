@@ -13,9 +13,15 @@ MonoBehaviour:
   m_Name: CrystalStarter
   m_EditorClassIdentifier: Assembly-CSharp::CharacterBase
   characterName: Crystal
-  characterId: 1
+  characterId: 7
   type1: 8
   type2: 0
+  characterSprite: {fileID: 0}
+  movepool:
+  - move: {fileID: 11400000, guid: 7ba338ee83613f14babcbb3bd7413f9f, type: 2}
+    learningLevel: 0
+  - move: {fileID: 11400000, guid: cc664059559f0144794c85ff620eea1d, type: 2}
+    learningLevel: 5
   health: 55
   attack: 55
   defense: 65

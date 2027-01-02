@@ -127,10 +127,38 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 841887043566155653, guid: a69e3113849045840ad0b930418668b6, type: 3}
+      propertyPath: characterName
+      value: Test Rival
+      objectReference: {fileID: 0}
+    - target: {fileID: 1038507986989757216, guid: a69e3113849045840ad0b930418668b6, type: 3}
+      propertyPath: level
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1038507986989757216, guid: a69e3113849045840ad0b930418668b6, type: 3}
+      propertyPath: characterBase
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 1127462166033830416, guid: a69e3113849045840ad0b930418668b6, type: 3}
       propertyPath: m_Name
       value: TestRival
       objectReference: {fileID: 0}
+    - target: {fileID: 2022455619231576742, guid: a69e3113849045840ad0b930418668b6, type: 3}
+      propertyPath: level
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2022455619231576742, guid: a69e3113849045840ad0b930418668b6, type: 3}
+      propertyPath: characterBase
+      value: 
+      objectReference: {fileID: 11400000, guid: 9208f6f8219d80048b2199de543c0204, type: 2}
+    - target: {fileID: 5353177084209644236, guid: a69e3113849045840ad0b930418668b6, type: 3}
+      propertyPath: level
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5353177084209644236, guid: a69e3113849045840ad0b930418668b6, type: 3}
+      propertyPath: characterBase
+      value: 
+      objectReference: {fileID: 11400000, guid: 81577205da98d2f418c10ef7201550db, type: 2}
     - target: {fileID: 7610710247742080982, guid: a69e3113849045840ad0b930418668b6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5
@@ -511,6 +539,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainCharacterData
   characterName: 
   team: {fileID: 1753831012}
+  dialogueCanvas: {fileID: 0}
+  dialogueName: {fileID: 0}
+  dialogue: {fileID: 0}
 --- !u!114 &779032575 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6439663965542909559, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
@@ -608,9 +639,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 735536044708450332, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
+      propertyPath: playerInput
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 1038507986989757216, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
       propertyPath: level
-      value: 20
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1038507986989757216, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
       propertyPath: characterBase
@@ -626,7 +661,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2022455619231576742, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
       propertyPath: level
-      value: 20
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 2022455619231576742, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
       propertyPath: characterBase
@@ -638,7 +673,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5353177084209644236, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
       propertyPath: level
-      value: 20
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5353177084209644236, guid: 256965889f214627b0206bcc03bd8d0f, type: 3}
       propertyPath: characterBase

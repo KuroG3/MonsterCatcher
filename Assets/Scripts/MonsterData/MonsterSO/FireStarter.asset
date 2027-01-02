@@ -12,10 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d607f6f31e38ae546a2dc3d9dc46bdf8, type: 3}
   m_Name: FireStarter
   m_EditorClassIdentifier: Assembly-CSharp::CharacterBase
-  characterName: Fire Cat
+  characterName: Fire
   characterId: 1
   type1: 2
   type2: 0
+  characterSprite: {fileID: 0}
+  movepool:
+  - move: {fileID: 11400000, guid: 7ba338ee83613f14babcbb3bd7413f9f, type: 2}
+    learningLevel: 0
+  - move: {fileID: 11400000, guid: 0893d349b2b36be41969e812efe23e08, type: 2}
+    learningLevel: 5
   health: 55
   attack: 65
   defense: 55

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3bb0d187b85ac44d9d99101d8884997, type: 3}
+  m_Name: FirePaw
+  m_EditorClassIdentifier: Assembly-CSharp::BaseMove
+  moveName: Fire Paw
+  moveDescription: Fire attack with the paws. Can burn.
+  basePower: 20
+  manaCost: 20
+  movePriority: 0
+  accuracy: 1
+  element: 2
+  category: 0
+  secondaryEffects: 1
+  secondaryEffectChance: 0.1
+  statusesToApply: 2
+  statusAmount: 1
+  statsToChange: 0
+  statChangeAmount: 1
+  moveFlags: 1

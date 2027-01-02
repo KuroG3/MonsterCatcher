@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnterOnBattle : MonoBehaviour
 {
@@ -38,6 +39,9 @@ public class EnterOnBattle : MonoBehaviour
         EnterOnBattle copiedTrigger = rivalCopy.GetComponent<EnterOnBattle>();
         if (copiedTrigger != null)
             copiedTrigger.enabled = false;
+
+        foreach (Renderer renderer in rivalCopy.GetComponentsInChildren<Renderer>(true))
+            renderer.enabled = false;
 
         DontDestroyOnLoad(rivalCopy.gameObject);
         CharacterData.SetBattleRival(rivalCopy);

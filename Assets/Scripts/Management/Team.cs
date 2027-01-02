@@ -20,7 +20,10 @@ public class Team : MonoBehaviour
             foreach (Monster member in teamMembers)
             {
                 if (member != null)
+                {
                     member.SetStats();
+                    member.SetStartingMoveset();
+                }
             }
         }
 
